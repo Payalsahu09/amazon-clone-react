@@ -1,0 +1,46 @@
+.appHeader {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+}
+
+.appMain {
+  padding-bottom: 28px;
+}
+
+.section {
+  padding: 22px 0 28px;
+}
+
+.sectionHeader {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+
+.sectionTitle {
+  margin: 0;
+  font-size: 22px;
+  letter-spacing: -0.02em;
+}
+
+.sectionMuted {
+  font-weight: 600;
+  color: var(--muted);
+}
+
+.sectionMeta {
+  color: var(--muted);
+  font-weight: 600;
+}
+
+@media (max-width: 640px) {
+  .sectionHeader {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+
